@@ -10,5 +10,3 @@ MCP6001-based current sensing
 High-current PCB design
 
 ## Board View
-<img width="825" height="687" alt="image" src="https://github.com/user-attachments/assets/2ed30521-e5d9-4e9b-8939-3361a319fa26" />
-<img width="610" height="755" alt="image" src="https://github.com/user-attachments/assets/43562742-a296-4f3d-bf63-376baab343cf" />
