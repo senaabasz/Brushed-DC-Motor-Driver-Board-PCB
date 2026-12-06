@@ -13,3 +13,5 @@ High-current PCB design
 ![PCB Design](Brushed%20DC%20Motor%20Driver%20Board%20PCB.png)
 
 ![PCB 3D View](Brushed%20DC%20Motor%20Driver%20Board%20PCB2.png)
+
+## Block Diagram
