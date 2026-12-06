@@ -15,3 +15,7 @@ High-current PCB design
 ![PCB 3D View](Brushed%20DC%20Motor%20Driver%20Board%20PCB2.png)
 
 ## Block Diagram
+![Brushed DC Motor Driver Block Diagram](BlockDiagramdc.png)
+[H-Bridge Circuit](hbridge.kicad_sch)
+[Power Circuit](power.kicad_sch)
+[Hole and Fiducial Design](hol_fiducial.kicad_sch)
